@@ -2,8 +2,7 @@ cask "rapto" do
   version "6.7"
   sha256 "8eecdb7b60fd32c0f901e8095181f844d17afba66a671395062fb23c43d90f49"
 
-  url "https://github.com/LevkaDev/Rapto/releases/download/v#{version}/Rapto.dmg",
-      verified: "github.com/LevkaDev/Rapto/"
+  url "https://github.com/LevkaDev/Rapto/releases/download/v#{version}/Rapto.dmg"
   name "Rapto"
   desc "Tiling window manager with layouts, window groups, and Desktops Bar"
   homepage "https://rapto.app/"
