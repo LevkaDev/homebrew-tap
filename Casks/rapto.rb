@@ -1,6 +1,6 @@
 cask "rapto" do
-  version "6.8"
-  sha256 "c59ca71de5ee6364b5a1b74fe22981dc3cef4ee51db83d2b819237285d752e13"
+  version "6.9"
+  sha256 "846ab930abd31221cb96c239a64b6722a639983892107c9c8bd05b6b77bb63fe"
 
   url "https://github.com/LevkaDev/Rapto/releases/download/v#{version}/Rapto.dmg"
   name "Rapto"
@@ -16,6 +16,7 @@ cask "rapto" do
   depends_on macos: :tahoe
 
   app "Rapto.app"
+  binary "#{appdir}/Rapto.app/Contents/Helpers/rapto"
 
   zap trash: [
     "~/Library/Application Support/Rapto",
