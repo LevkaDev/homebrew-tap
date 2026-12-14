@@ -1,6 +1,6 @@
 cask "rapto" do
-  version "6.10"
-  sha256 "3584cdefbafb25211dad66af8ba6769908bc70d81dca48e0ca8d7f063d92e74f"
+  version "6.11"
+  sha256 "e224f02a281b4247c9d2dfce1a434683e5f3bc6a438c732067310b8b166efc75"
 
   url "https://github.com/LevkaDev/Rapto/releases/download/v#{version}/Rapto.dmg"
   name "Rapto"
